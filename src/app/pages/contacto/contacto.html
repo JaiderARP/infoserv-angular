@@ -1,0 +1,85 @@
+<section class="contact-page">
+  <div class="container">
+    <div class="page-header">
+      <p class="eyebrow">CONTÁCTANOS</p>
+      <h1>¿Tienes alguna pregunta? Estamos aquí para ayudarte</h1>
+    </div>
+
+    <div *ngIf="!enviado; else mensajeExito" class="contact-grid">
+      <div class="info-panel">
+        <div class="info-item">
+          <div class="icon-box">✉</div>
+          <div>
+            <h3>Correo Electrónico</h3>
+            <p>info&#64;infoserv.com</p>
+            <p>soporte&#64;infoserv.com</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="icon-box">✆</div>
+          <div>
+            <h3>Teléfono</h3>
+            <p>+34 123 456 789</p>
+            <p>+34 987 654 321</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="icon-box">⌖</div>
+          <div>
+            <h3>Dirección</h3>
+            <p>Calle Principal 123</p>
+            <p>28001 Madrid, España</p>
+          </div>
+        </div>
+
+        <div class="schedule-box">
+          <h3>Horario de Atención</h3>
+          <p>Lunes a Viernes: 9:00 - 18:00</p>
+          <p>Sábados: 10:00 - 14:00</p>
+          <p>Domingos: Cerrado</p>
+        </div>
+      </div>
+
+      <form class="form-panel" (ngSubmit)="enviarFormulario()">
+        <input
+          type="text"
+          name="nombre"
+          placeholder="Nombre"
+          class="form-input"
+          [(ngModel)]="formulario.nombre"
+        >
+        <small class="error-text" *ngIf="errores.nombre">{{ errores.nombre }}</small>
+
+        <input
+          type="email"
+          name="correo"
+          placeholder="Correo electrónico"
+          class="form-input"
+          [(ngModel)]="formulario.correo"
+        >
+        <small class="error-text" *ngIf="errores.correo">{{ errores.correo }}</small>
+
+        <textarea
+          name="mensaje"
+          placeholder="Mensaje"
+          class="form-textarea"
+          [(ngModel)]="formulario.mensaje"
+        ></textarea>
+        <small class="error-text" *ngIf="errores.mensaje">{{ errores.mensaje }}</small>
+
+        <button type="submit" class="submit-btn">
+          Enviar consulta
+        </button>
+      </form>
+    </div>
+
+    <ng-template #mensajeExito>
+      <div class="success-box">
+        <h2>¡Mensaje enviado!</h2>
+        <p>Gracias por contactarte con InfoServ. Te responderemos pronto.</p>
+      </div>
+    </ng-template>
+  </div>
+</section>

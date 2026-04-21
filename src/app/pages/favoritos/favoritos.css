@@ -1,0 +1,131 @@
+.container {
+  width: min(92%, 1120px);
+  margin: 0 auto;
+}
+
+.favoritos-page {
+  background: linear-gradient(180deg, #03112f 0%, #020b22 100%);
+  min-height: calc(100vh - 140px);
+  padding: 56px 0 70px;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  color: #4ea1ff;
+  margin-bottom: 12px;
+}
+
+.page-header h1 {
+  color: #ffffff;
+  font-size: 2.6rem;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  background: #ececec;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.card-body {
+  padding: 20px 18px 22px;
+}
+
+.service-tag {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 6px 12px;
+  background: #dbe2ff;
+  color: #5d7cff;
+  border-radius: 999px;
+  font-size: 0.78rem;
+}
+
+.card-body h3 {
+  color: #0c1733;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.card-body p {
+  color: #5b6473;
+  font-size: 0.94rem;
+  min-height: 52px;
+  margin-bottom: 16px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.card-button,
+.remove-button,
+.primary-link {
+  display: inline-block;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.86rem;
+  font-weight: 700;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.card-button,
+.primary-link {
+  background: #ff6a3d;
+  color: #ffffff;
+}
+
+.remove-button {
+  background: #2450f5;
+  color: #ffffff;
+}
+
+.empty-box {
+  max-width: 680px;
+  margin: 0 auto;
+  background: #ececec;
+  border-radius: 24px;
+  padding: 30px 24px;
+  text-align: center;
+  color: #09142f;
+}
+
+.toast {
+  position: fixed;
+  top: 92px;
+  right: 24px;
+  background: #eff6ff;
+  color: #1e3a8a;
+  border-left: 5px solid #2563eb;
+  padding: 14px 18px;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+  z-index: 9999;
+}
+
+@media (max-width: 950px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}

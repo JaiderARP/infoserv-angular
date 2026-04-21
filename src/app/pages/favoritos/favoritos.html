@@ -1,0 +1,40 @@
+<section class="favoritos-page">
+  <div class="container">
+    <div class="page-header">
+      <p class="eyebrow">FAVORITOS</p>
+      <h1>Servicios guardados</h1>
+    </div>
+
+    <div class="services-grid" *ngIf="favoritos.length > 0; else vacio">
+      <article class="service-card" *ngFor="let servicio of favoritos">
+        <div class="card-body">
+          <span class="service-tag">{{ servicio.categoria }}</span>
+          <h3>{{ servicio.nombre }}</h3>
+          <p>{{ servicio.descripcion }}</p>
+
+          <div class="actions">
+            <a class="card-button" [routerLink]="['/detalle', servicio.id]">
+              Ver más
+            </a>
+
+            <button class="remove-button" (click)="quitarFavorito(servicio.id)">
+              Quitar
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <ng-template #vacio>
+      <div class="empty-box">
+        <h2>No tienes favoritos guardados</h2>
+        <p>Agrega servicios desde el detalle para verlos aquí.</p>
+        <a routerLink="/servicios" class="primary-link">Ir a servicios</a>
+      </div>
+    </ng-template>
+  </div>
+</section>
+
+<div class="toast" *ngIf="mostrarToast">
+  {{ mensajeToast }}
+</div>

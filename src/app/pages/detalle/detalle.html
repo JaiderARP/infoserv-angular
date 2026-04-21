@@ -1,0 +1,29 @@
+<section class="detalle-page">
+  <div class="container">
+    <a routerLink="/servicios" class="back-btn">← Volver</a>
+
+    <div class="detail-card" *ngIf="servicio; else noEncontrado">
+      <div class="service-tag">{{ servicio.categoria }}</div>
+
+      <h1>{{ servicio.nombre }}</h1>
+      <p class="detail-short">{{ servicio.descripcion }}</p>
+      <p class="detail-full">{{ servicio.descripcionCompleta }}</p>
+
+      <button class="favorite-btn" (click)="toggleFavorito()">
+        ♥ {{ esFavorito(servicio.id) ? 'Quitar de favoritos' : 'Agregar a favoritos' }}
+      </button>
+    </div>
+
+    <ng-template #noEncontrado>
+      <div class="empty-box">
+        <h2>Servicio no encontrado</h2>
+        <p>El servicio solicitado no existe o no está disponible.</p>
+        <a routerLink="/servicios" class="primary-link">Volver al catálogo</a>
+      </div>
+    </ng-template>
+  </div>
+</section>
+
+<div class="toast" *ngIf="mostrarToast">
+  {{ mensajeToast }}
+</div>

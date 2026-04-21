@@ -1,0 +1,43 @@
+<section class="services-page">
+  <div class="container">
+    <div class="page-header">
+      <p class="eyebrow">NUESTROS SERVICIOS</p>
+      <h1>Explora nuestro catálogo completo de servicios profesionales</h1>
+
+      <div class="top-actions">
+        <a routerLink="/crear" class="create-button">+ Crear servicio</a>
+      </div>
+
+      <div class="filters">
+        <button
+          *ngFor="let categoria of categorias"
+          class="filter-btn"
+          [class.active]="categoriaActiva === categoria"
+          (click)="filtrarPorCategoria(categoria)"
+        >
+          {{ categoria }}
+        </button>
+      </div>
+    </div>
+
+    <div class="services-grid">
+      <article class="service-card" *ngFor="let servicio of serviciosFiltrados">
+        <div class="card-body">
+          <span class="service-tag">{{ servicio.categoria }}</span>
+          <h3>{{ servicio.nombre }}</h3>
+          <p>{{ servicio.descripcion }}</p>
+
+          <div class="service-actions">
+            <a class="card-button" [routerLink]="['/detalle', servicio.id]">
+              Ver más
+            </a>
+
+            <button class="delete-button" (click)="eliminarServicio(servicio.id)">
+              Eliminar
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,28 @@
+<section class="hero-section">
+  <div class="container hero-content">
+    <p class="eyebrow">SOLUCIONES DIGITALES PARA TU NEGOCIO</p>
+    <h1>Bienvenido a InfoServ</h1>
+    <p class="hero-text">Explora nuestros servicios profesionales</p>
+    <a routerLink="/servicios" class="cta-button">Explora nuestros servicios →</a>
+  </div>
+</section>
+
+<section class="services-preview">
+  <div class="container">
+    <div class="section-header">
+      <h2>Nuestros Servicios</h2>
+      <p>Creamos experiencias digitales pensadas para tu negocio.</p>
+    </div>
+
+    <div class="cards-grid">
+      <article class="service-card" *ngFor="let servicio of serviciosDestacados">
+        <div class="card-accent" [ngClass]="servicio.color"></div>
+        <div class="card-body">
+          <h3>{{ servicio.nombre }}</h3>
+          <p>{{ servicio.descripcion }}</p>
+          <a class="card-button" [routerLink]="['/detalle', servicio.id]">Ver más</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,57 @@
+<section class="crear-page">
+  <div class="container">
+    <div class="page-header">
+      <p class="eyebrow">CREAR SERVICIO</p>
+      <h1>Registra un nuevo servicio en InfoServ</h1>
+    </div>
+
+    <div class="form-panel">
+      <form (ngSubmit)="crearServicio()">
+        <input
+          type="text"
+          name="nombre"
+          placeholder="Nombre del servicio"
+          class="form-input"
+          [(ngModel)]="formulario.nombre"
+        >
+
+        <input
+          type="text"
+          name="categoria"
+          placeholder="Categoría"
+          class="form-input"
+          [(ngModel)]="formulario.categoria"
+        >
+
+        <textarea
+          name="descripcion"
+          placeholder="Descripción breve"
+          class="form-textarea"
+          [(ngModel)]="formulario.descripcion"
+        ></textarea>
+
+        <textarea
+          name="descripcionCompleta"
+          placeholder="Descripción completa"
+          class="form-textarea"
+          [(ngModel)]="formulario.descripcionCompleta"
+        ></textarea>
+
+        <input
+          type="text"
+          name="imagen"
+          placeholder="URL de la imagen"
+          class="form-input"
+          [(ngModel)]="formulario.imagen"
+        >
+
+        <button type="submit" class="submit-btn">
+          Crear servicio
+        </button>
+      </form>
+
+      <div class="message-error" *ngIf="mensajeError">{{ mensajeError }}</div>
+      <div class="message-success" *ngIf="mensajeExito">{{ mensajeExito }}</div>
+    </div>
+  </div>
+</section>

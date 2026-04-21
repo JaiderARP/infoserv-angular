@@ -1,0 +1,136 @@
+.container {
+  width: min(92%, 1120px);
+  margin: 0 auto;
+}
+
+.hero-section {
+  background:
+    radial-gradient(circle at center, rgba(18, 55, 120, 0.35), transparent 35%),
+    linear-gradient(180deg, #03112f 0%, #020b22 100%);
+  padding: 90px 0 110px;
+  text-align: center;
+}
+
+.hero-content {
+  color: #ffffff;
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  color: #4ea1ff;
+  margin-bottom: 16px;
+}
+
+.hero-content h1 {
+  font-size: clamp(2.6rem, 5vw, 4rem);
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.hero-text {
+  color: #e5e7eb;
+  margin-bottom: 28px;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ff6a3d;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 999px;
+  box-shadow: 0 0 25px rgba(255, 106, 61, 0.35);
+  transition: 0.2s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-1px);
+  background: #ff5b2b;
+}
+
+.services-preview {
+  background: linear-gradient(180deg, #020b22 0%, #03112f 100%);
+  padding: 40px 0 70px;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.section-header h2 {
+  color: #ffffff;
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+
+.section-header p {
+  color: #b7c0d6;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.service-card {
+  overflow: hidden;
+  border-radius: 18px;
+  background: #e9e9e9;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.card-accent {
+  height: 78px;
+}
+
+.card-accent-1 {
+  background: #ff6a3d;
+}
+
+.card-accent-2 {
+  background: #f79b3d;
+}
+
+.card-accent-3 {
+  background: #f1c15a;
+}
+
+.card-body {
+  padding: 18px 16px 20px;
+}
+
+.card-body h3 {
+  color: #09142f;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.card-body p {
+  color: #5f6778;
+  font-size: 0.92rem;
+  min-height: 54px;
+  margin-bottom: 14px;
+}
+
+.card-button {
+  display: inline-block;
+  background: #ff6a3d;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+@media (max-width: 900px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}

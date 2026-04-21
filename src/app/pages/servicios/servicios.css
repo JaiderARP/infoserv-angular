@@ -1,0 +1,148 @@
+.container {
+  width: min(92%, 1120px);
+  margin: 0 auto;
+}
+
+.services-page {
+  background: linear-gradient(180deg, #03112f 0%, #020b22 100%);
+  min-height: calc(100vh - 140px);
+  padding: 56px 0 70px;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  color: #4ea1ff;
+  margin-bottom: 16px;
+}
+
+.page-header h1 {
+  color: #ffffff;
+  font-size: clamp(2.1rem, 4vw, 3.4rem);
+  line-height: 1.15;
+  max-width: 760px;
+  margin: 0 auto 20px;
+}
+
+.top-actions {
+  margin-bottom: 22px;
+}
+
+.create-button {
+  display: inline-block;
+  background: #ff6a3d;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 12px 18px;
+  border-radius: 999px;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filter-btn {
+  background: transparent;
+  color: #dbe5ff;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #143b82;
+  border-color: #4ea1ff;
+  color: #ffffff;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  background: #ececec;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.card-body {
+  padding: 20px 18px 22px;
+}
+
+.service-tag {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 6px 12px;
+  background: #dbe2ff;
+  color: #5d7cff;
+  border-radius: 999px;
+  font-size: 0.78rem;
+}
+
+.card-body h3 {
+  color: #0c1733;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.card-body p {
+  color: #5b6473;
+  font-size: 0.94rem;
+  min-height: 52px;
+  margin-bottom: 16px;
+}
+
+.service-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.card-button,
+.delete-button {
+  display: inline-block;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.86rem;
+  font-weight: 700;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.card-button {
+  background: #ff6a3d;
+  color: #ffffff;
+}
+
+.delete-button {
+  background: #2450f5;
+  color: #ffffff;
+}
+
+@media (max-width: 950px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
